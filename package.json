@@ -5,6 +5,10 @@
     "svelte"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shreyassanthu77/wysiwyg-svelte.git"
+  },
   "files": [
     "dist",
     "!dist/**/*.test.*",
